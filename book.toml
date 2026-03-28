@@ -1,0 +1,6 @@
+[book]
+authors = ["nobody"]
+language = "en"
+multilingual = false
+src = "src"
+title = "Neju's Fantasy Project Seeds"
